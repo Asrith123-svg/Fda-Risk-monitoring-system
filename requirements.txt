@@ -1,0 +1,9 @@
+streamlit
+faiss-cpu
+sentence-transformers
+nltk
+pdfplumber
+requests
+beautifulsoup4
+groq
+tqdm
